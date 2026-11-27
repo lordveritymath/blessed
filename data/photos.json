@@ -1,0 +1,68 @@
+[
+    {
+        "title": "λ = (6)",
+        "img": "./images/young1.svg",
+        "description": "Hλ = 720; dim S^λ = 6!/720 = 1.",
+        "code": "lambda_6"
+    },
+    {
+        "title": "λ = (5,1)",
+        "img": "./images/young2.svg",
+        "description": "Hλ = 144; dim S^λ = 6!/144 = 5.",
+        "code": "lambda_5_1"
+    },
+    {
+        "title": "λ = (4,2)",
+        "img": "./images/young3.svg",
+        "description": "Hλ = 80; dim S^λ = 6!/80 = 9.",
+        "code": "lambda_4_2"
+    },
+    {
+        "title": "λ = (4,1,1)",
+        "img": "./images/young4.svg",
+        "description": "Hλ = 72; dim S^λ = 6!/72 = 10.",
+        "code": "lambda_4_1_1"
+    },
+    {
+        "title": "λ = (3,3)",
+        "img": "./images/young5.svg",
+        "description": "Hλ = 144; dim S^λ = 6!/144 = 5.",
+        "code": "lambda_3_3"
+    },
+    {
+        "title": "λ = (3,2,1)",
+        "img": "./images/young6.svg",
+        "description": "Hλ = 45; dim S^λ = 6!/45 = 16.",
+        "code": "lambda_3_2_1"
+    },
+    {
+        "title": "λ = (3,1,1,1)",
+        "img": "./images/young7.svg",
+        "description": "Hλ = 72; dim S^λ = 6!/72 = 10.",
+        "code": "lambda_3_1_1_1"
+    },
+    {
+        "title": "λ = (2,2,2)",
+        "img": "./images/young8.svg",
+        "description": "Hλ = 144; dim S^λ = 6!/144 = 5.",
+        "code": "lambda_2_2_2"
+    },
+    {
+        "title": "λ = (2,2,1,1)",
+        "img": "./images/young9.svg",
+        "description": "Hλ = 80; dim S^λ = 6!/80 = 9.",
+        "code": "lambda_2_2_1_1"
+    },
+    {
+        "title": "λ = (2,1,1,1,1)",
+        "img": "./images/young10.svg",
+        "description": "Hλ = 144; dim S^λ = 6!/144 = 5.",
+        "code": "lambda_2_1_1_1_1"
+    },
+    {
+        "title": "λ = (1,1,1,1,1,1)",
+        "img": "./images/young11.svg",
+        "description": "Hλ = 720; dim S^λ = 6!/720 = 1.",
+        "code": "lambda_1_1_1_1_1_1"
+    }
+]

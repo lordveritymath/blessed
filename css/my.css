@@ -1,0 +1,10 @@
+.card-subtitle { margin-top: 1.5rem; }
+.people { display: block; width: 100%; height: 220px; object-fit: contain; }
+.card-bottom { margin-top: auto; }
+.person-card { width: 100%; min-width: 0; }
+.person-card .card-body { overflow-wrap: break-word; }
+.person-card a { overflow-wrap: anywhere; }
+#node_for_insert { padding: 0; }
+@media (max-width: 576px) { .people { height: 200px; } }
+
+.person-card .card-body { width: 100%; min-width: 0; }
